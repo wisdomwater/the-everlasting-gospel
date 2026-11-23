@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "The preface introduces Klein-Nicolai’s vision of justice ordered toward restoration. It offers a pastoral companion for readers carrying religious fear, wounds, and tentative hope, without requiring agreement or certainty.",
+      "keywords": [
+        "pastoral invitation",
+        "restoration",
+        "religious fear"
+      ],
+      "themes": [
+        "hope",
+        "mercy",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-001": {
+      "contentId": "day-001",
+      "summary": "God’s many names are gathered around love as a steady, unchanging center. Creation is offered as an outpouring of care that does not abandon what it has formed.",
+      "keywords": [
+        "divine love",
+        "creation",
+        "belonging"
+      ],
+      "themes": [
+        "love",
+        "trust",
+        "divine-presence"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 1 — The Heart That Gives Itself"
+    },
+    "day-002": {
+      "contentId": "day-002",
+      "summary": "Correction and difficulty are considered through the image of love that remains. The reflection invites trust in renewal without interpreting divine care as rejection.",
+      "keywords": [
+        "steadfast love",
+        "correction",
+        "renewal"
+      ],
+      "themes": [
+        "love",
+        "mercy",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 2 — Love That Does Not Let Go"
+    },
+    "day-003": {
+      "contentId": "day-003",
+      "summary": "Wrath is explored as the experience of love meeting resistance. The reading imagines severity as temporary work toward awakening and restoration rather than abandonment.",
+      "keywords": [
+        "wrath",
+        "resistance",
+        "restoration"
+      ],
+      "themes": [
+        "mercy",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 3 — When Love Feels Severe"
+    },
+    "day-004": {
+      "contentId": "day-004",
+      "summary": "The image of fire points toward release from what binds and fractures life. Love’s purpose is presented as healing and freedom rather than endless struggle.",
+      "keywords": [
+        "purifying fire",
+        "freedom",
+        "healing"
+      ],
+      "themes": [
+        "freedom",
+        "love",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 4 — Fire That Frees"
+    },
+    "day-005": {
+      "contentId": "day-005",
+      "summary": "The divine will is contemplated as a patient intention rather than a fading wish. Long seasons of wandering are held within a hope of renewal and homecoming.",
+      "keywords": [
+        "divine will",
+        "patience",
+        "homecoming"
+      ],
+      "themes": [
+        "trust",
+        "perseverance",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 5 — The Will That Waits"
+    },
+    "day-006": {
+      "contentId": "day-006",
+      "summary": "God’s enduring yes allows room for resistance while refusing to abandon healing. The reflection invites surrender to a love whose patience outlasts defiance.",
+      "keywords": [
+        "patient love",
+        "resistance",
+        "surrender"
+      ],
+      "themes": [
+        "perseverance",
+        "surrender",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 6 — The Long Yes of God"
+    },
+    "day-007": {
+      "contentId": "day-007",
+      "summary": "Only what is rooted in love is imagined as enduring without end. Fear and distortion are approached as temporary conditions that can be released.",
+      "keywords": [
+        "endurance",
+        "rootedness",
+        "releasing fear"
+      ],
+      "themes": [
+        "love",
+        "hope",
+        "surrender"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 7 — What Cannot Last Forever"
+    },
+    "day-008": {
+      "contentId": "day-008",
+      "summary": "Refining gold becomes an image of the difference between the soul and what obscures it. Purification is offered as revealing a creature’s goodness rather than erasing its identity.",
+      "keywords": [
+        "refinement",
+        "true identity",
+        "gold"
+      ],
+      "themes": [
+        "grace",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 8 — What Is Not You"
+    },
+    "day-009": {
+      "contentId": "day-009",
+      "summary": "Sin is described as the misdirection of capacities made good. Conversion becomes a gathering and reorientation of life rather than the destruction of the person.",
+      "keywords": [
+        "conversion",
+        "reorientation",
+        "created goodness"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 9 — Returning to Right Use"
+    },
+    "day-010": {
+      "contentId": "day-010",
+      "summary": "The fall is explored as losing one’s center rather than acquiring an evil essence. The reflection hopes that even deep opposition can be brought back toward humility and belonging.",
+      "keywords": [
+        "the fall",
+        "created nature",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "hope",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 10 — The Nature Beneath the Fall"
+    },
+    "day-011": {
+      "contentId": "day-011",
+      "summary": "The desire to decide who deserves mercy is gently questioned. Remembering our own fragility becomes a way for compassion and the heart’s capacity to grow.",
+      "keywords": [
+        "widening mercy",
+        "judgment",
+        "compassion"
+      ],
+      "themes": [
+        "compassion",
+        "humility",
+        "mercy"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 11 — The Measure of Love"
+    },
+    "day-012": {
+      "contentId": "day-012",
+      "summary": "Fear of generous mercy is met with the image of an ocean that does not run dry. The reading invites a wider understanding of love without turning belief into coercion.",
+      "keywords": [
+        "wide mercy",
+        "fear",
+        "generosity"
+      ],
+      "themes": [
+        "mercy",
+        "freedom",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 12 — The Wideness We Fear"
+    },
+    "day-013": {
+      "contentId": "day-013",
+      "summary": "The mercy withheld from others shapes the room we have to receive it ourselves. Shared dependence on grace softens judgment and invites generosity.",
+      "keywords": [
+        "giving mercy",
+        "receiving grace",
+        "shared need"
+      ],
+      "themes": [
+        "mercy",
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 13 — The Measure We Carry"
+    },
+    "day-014": {
+      "contentId": "day-014",
+      "summary": "An honest look at shared brokenness becomes an invitation to tenderness. Humility replaces comparison, opening room for a mercy as deep as our need.",
+      "keywords": [
+        "honest self-examination",
+        "comparison",
+        "brokenness"
+      ],
+      "themes": [
+        "humility",
+        "mercy",
+        "compassion"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 14 — The Honest Mirror"
+    },
+    "day-015": {
+      "contentId": "day-015",
+      "summary": "Recognizing our own need makes mercy feel less like a reward and more like breath. Gratitude for healing expands into hope for the restoration of others.",
+      "keywords": [
+        "spacious mercy",
+        "shared healing",
+        "gratitude"
+      ],
+      "themes": [
+        "mercy",
+        "gratitude",
+        "compassion"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 15 — When Mercy Becomes Spacious"
+    },
+    "day-016": {
+      "contentId": "day-016",
+      "summary": "Christ’s reconciling work is contemplated as more enduring than the harm that resists it. Faithfulness rather than immediate appearances becomes the measure of hope.",
+      "keywords": [
+        "Christ",
+        "redemption",
+        "faithful love"
+      ],
+      "themes": [
+        "hope",
+        "trust",
+        "perseverance"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 16 — Stronger Than All Loss"
+    },
+    "day-017": {
+      "contentId": "day-017",
+      "summary": "Redemption joins strength with compassion and does not lose interest when healing is difficult. Captivity and fear are held within an image of patient liberation.",
+      "keywords": [
+        "redemption",
+        "captivity",
+        "liberation"
+      ],
+      "themes": [
+        "freedom",
+        "compassion",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 17 — Strong Enough to Free"
+    },
+    "day-018": {
+      "contentId": "day-018",
+      "summary": "Victory is imagined as complete restoration rather than domination. The reflection hopes for an end to captivity in which humility and praise arise freely.",
+      "keywords": [
+        "victory",
+        "reconciliation",
+        "freely given praise"
+      ],
+      "themes": [
+        "freedom",
+        "hope",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 18 — Victory Without Remainder"
+    },
+    "day-019": {
+      "contentId": "day-019",
+      "summary": "Pride can make even the promise of healing feel threatening. Grace waits for the moment when humility opens the soul to receive help.",
+      "keywords": [
+        "pride",
+        "humility",
+        "receiving help"
+      ],
+      "themes": [
+        "humility",
+        "grace",
+        "surrender"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 19 — When Pride Finally Softens"
+    },
+    "day-020": {
+      "contentId": "day-020",
+      "summary": "A vision of healing unsettles what depends on fear and separation. The reading invites listening beyond defensive certainty to a love that does not need to shout.",
+      "keywords": [
+        "fear",
+        "defensiveness",
+        "quiet love"
+      ],
+      "themes": [
+        "attention",
+        "humility",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 20 — Love That Cannot Be Silenced"
+    },
+    "day-021": {
+      "contentId": "day-021",
+      "summary": "Different uses of everlasting are considered through what sustains them. Love is rooted in God, while fear and harm are pictured as borrowing time.",
+      "keywords": [
+        "everlasting",
+        "eternity",
+        "what endures"
+      ],
+      "themes": [
+        "hope",
+        "trust",
+        "uncertainty"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 21 — The Depth of Forever"
+    },
+    "day-022": {
+      "contentId": "day-022",
+      "summary": "Enduring life is described as participation in God rather than self-sustaining strength. Trust loosens fear by returning attention to the source that continues to hold us.",
+      "keywords": [
+        "eternal life",
+        "participation",
+        "being held"
+      ],
+      "themes": [
+        "trust",
+        "hope",
+        "divine-presence"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 22 — Held Beyond Time"
+    },
+    "day-023": {
+      "contentId": "day-023",
+      "summary": "The language of forever is approached with patience rather than rigid calculation. Eternal life becomes a present communion that unfolds through changing seasons.",
+      "keywords": [
+        "forever",
+        "ages",
+        "communion"
+      ],
+      "themes": [
+        "uncertainty",
+        "trust",
+        "divine-presence"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 23 — Seasons Within Forever"
+    },
+    "day-024": {
+      "contentId": "day-024",
+      "summary": "The ages are imagined as a river moving toward homecoming. Completion gathers what has been entrusted without erasing relationship or what is essential.",
+      "keywords": [
+        "ages",
+        "homecoming",
+        "gathering"
+      ],
+      "themes": [
+        "hope",
+        "trust",
+        "rest"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 24 — The Returning of All Things"
+    },
+    "day-025": {
+      "contentId": "day-025",
+      "summary": "Fire becomes an image of reckoning that lasts while harm remains unhealed. The reflection holds the seriousness of resistance within the hope that suffering is not the final purpose.",
+      "keywords": [
+        "purifying fire",
+        "reckoning",
+        "resistance"
+      ],
+      "themes": [
+        "suffering",
+        "hope",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 25 — When the Fire Has Nothing Left to Burn"
+    },
+    "day-026": {
+      "contentId": "day-026",
+      "summary": "What feels endless is distinguished from what has its source in God. Even severe seasons are contemplated within a hope that evil cannot sustain itself forever.",
+      "keywords": [
+        "evil",
+        "limited duration",
+        "divine endurance"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 26 — What Has No Root Cannot Last"
+    },
+    "day-027": {
+      "contentId": "day-027",
+      "summary": "Love, glory, and life are considered as rooted in God rather than merely lasting a long time. The reading asks what in us belongs to that enduring source.",
+      "keywords": [
+        "eternity",
+        "enduring life",
+        "divine source"
+      ],
+      "themes": [
+        "divine-presence",
+        "hope",
+        "attention"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 27 — The Measure of What Endures"
+    },
+    "day-028": {
+      "contentId": "day-028",
+      "summary": "Christ’s work of correction is pictured as serving a purpose within time. The hoped-for end is all things gathered into peace rather than an endless need for opposition.",
+      "keywords": [
+        "Christ",
+        "gathering",
+        "completion"
+      ],
+      "themes": [
+        "hope",
+        "rest",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 28 — When All Things Are Gathered"
+    },
+    "day-029": {
+      "contentId": "day-029",
+      "summary": "Death is explored as more than the ending of the body. Turning from fear and resistance toward life becomes a present invitation to healing.",
+      "keywords": [
+        "death",
+        "turning toward life",
+        "healing"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "hope",
+        "freedom"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 29 — Passing Through Death Toward Life"
+    },
+    "day-030": {
+      "contentId": "day-030",
+      "summary": "The old images of death name forms of estrangement and harm. Their severity is held within a hope that mercy continues its work rather than leaving life finally closed.",
+      "keywords": [
+        "death",
+        "estrangement",
+        "mercy"
+      ],
+      "themes": [
+        "suffering",
+        "mercy",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 30 — The Many Faces of Death—and the Quiet Work of Mercy"
+    },
+    "day-031": {
+      "contentId": "day-031",
+      "summary": "The reflection considers inward deadness before bodily death and the possibility of healing now. What obscures the likeness of God is met with an invitation to return to life.",
+      "keywords": [
+        "inner death",
+        "awakening",
+        "return"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 31 — Between the Deaths"
+    },
+    "day-032": {
+      "contentId": "day-032",
+      "summary": "Darkness, prison, and abyss are read as images of deep unrest. Justice is contemplated as proportionate care that does not forget the soul even in severe reckoning.",
+      "keywords": [
+        "depths",
+        "proportionate justice",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "suffering",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 32 — Held Even in the Depths"
+    },
+    "day-033": {
+      "contentId": "day-033",
+      "summary": "Fear of judgment is met by a vision of careful discernment and compassion. Trusting love offers a present freedom from dread and a movement toward rest.",
+      "keywords": [
+        "judgment",
+        "fear",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "trust",
+        "mercy"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 33 — Beyond Fear, Toward Rest"
+    },
+    "day-034": {
+      "contentId": "day-034",
+      "summary": "Purifying fire becomes an image of love’s persistent work through trials. The reading invites consent to healing now while holding hope beyond death.",
+      "keywords": [
+        "trials",
+        "purifying fire",
+        "consent"
+      ],
+      "themes": [
+        "suffering",
+        "spiritual-growth",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 34 — The Fire That Heals"
+    },
+    "day-035": {
+      "contentId": "day-035",
+      "summary": "Early awakening is described as relationship rather than superiority. Different gifts and degrees of readiness are honored within the invitation to live close to God.",
+      "keywords": [
+        "awakening",
+        "first fruits",
+        "closeness"
+      ],
+      "themes": [
+        "humility",
+        "divine-presence",
+        "grace"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 35 — The First Awakening"
+    },
+    "day-036": {
+      "contentId": "day-036",
+      "summary": "Different times of awakening are considered without ranking human worth. The cost of postponing transformation is named while hope for those on longer roads remains.",
+      "keywords": [
+        "awakening",
+        "delay",
+        "longer roads"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "hope",
+        "perseverance"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 36 — Born in Time, Awakened in Love"
+    },
+    "day-037": {
+      "contentId": "day-037",
+      "summary": "The promise that every knee will bow is contemplated as recognition rather than compulsion. Patient love remains alongside the seriousness of opportunities lost through delay.",
+      "keywords": [
+        "every knee",
+        "recognition",
+        "patient love"
+      ],
+      "themes": [
+        "surrender",
+        "hope",
+        "freedom"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 37 — When Every Knee Softens"
+    },
+    "day-038": {
+      "contentId": "day-038",
+      "summary": "Scriptural worlds are explored as seasons of history rather than separate places. Quiet faithfulness can endure uncertainty while looking toward a deeper stillness.",
+      "keywords": [
+        "ages",
+        "history",
+        "quiet faithfulness"
+      ],
+      "themes": [
+        "perseverance",
+        "uncertainty",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 38 — The Seasons We Pass Through"
+    },
+    "day-039": {
+      "contentId": "day-039",
+      "summary": "Ages of patient reconciliation are pictured as moving toward stillness. The reflection imagines an eternity in which nothing remains to be healed.",
+      "keywords": [
+        "silent eternity",
+        "reconciliation",
+        "stillness"
+      ],
+      "themes": [
+        "rest",
+        "hope",
+        "divine-presence"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 39 — The Stillness Beyond All Ages"
+    },
+    "day-040": {
+      "contentId": "day-040",
+      "summary": "Guidance and correction are imagined as reaching fulfillment in direct communion. The reading hopes for nearness in which fear no longer needs to teach.",
+      "keywords": [
+        "mediation",
+        "nearness",
+        "communion"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 40 — When Mediation Gives Way to Nearness"
+    },
+    "day-041": {
+      "contentId": "day-041",
+      "summary": "Judgment is contemplated as serious work directed toward transformed resistance. Its hoped-for completion is truthful consent and reconciliation rather than permanent opposition.",
+      "keywords": [
+        "restorative judgment",
+        "consent",
+        "reconciliation"
+      ],
+      "themes": [
+        "mercy",
+        "surrender",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 41 — When Justice Finishes Its Work"
+    },
+    "day-042": {
+      "contentId": "day-042",
+      "summary": "Grace is pictured as exceeding the spread of sin rather than merely balancing it. The reading holds differing times of awakening within a hope of restored life.",
+      "keywords": [
+        "abounding grace",
+        "sin",
+        "restored life"
+      ],
+      "themes": [
+        "grace",
+        "hope",
+        "perseverance"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 42 — When Grace Has the Final Word"
+    },
+    "day-043": {
+      "contentId": "day-043",
+      "summary": "Christ’s prayer from the cross is heard as a persistent appeal for forgiveness. The reflection invites rest in a mercy that begins before understanding is complete.",
+      "keywords": [
+        "cross",
+        "forgiveness",
+        "prayer for all"
+      ],
+      "themes": [
+        "prayer",
+        "mercy",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 43 — When Love Prays for All"
+    },
+    "day-044": {
+      "contentId": "day-044",
+      "summary": "Amen becomes an act of surrender to divine faithfulness. Prayer for healing and deliverance opens into trust that love carries its purpose toward completion.",
+      "keywords": [
+        "amen",
+        "faithful prayer",
+        "deliverance"
+      ],
+      "themes": [
+        "prayer",
+        "surrender",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 44 — The Amen That Holds"
+    },
+    "day-045": {
+      "contentId": "day-045",
+      "summary": "Prayer for all is contemplated as participation in God’s truthful desire to restore. The reading invites confidence that hope and divine love do not finally contradict each other.",
+      "keywords": [
+        "amen",
+        "prayer for all",
+        "faithfulness"
+      ],
+      "themes": [
+        "prayer",
+        "hope",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 45 — The Amen That Cannot Lie"
+    },
+    "day-046": {
+      "contentId": "day-046",
+      "summary": "Mercy is imagined as reaching everything God has made. Creation’s continued belonging becomes an invitation to trust that no part of a life is outside care.",
+      "keywords": [
+        "mercy for all",
+        "creation",
+        "belonging"
+      ],
+      "themes": [
+        "mercy",
+        "trust",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 46 — Mercy That Misses Nothing"
+    },
+    "day-047": {
+      "contentId": "day-047",
+      "summary": "Reconciliation is pictured as gathering every fracture into relationship. Creation’s groaning and the end of death lead toward the hope of God all in all.",
+      "keywords": [
+        "reconciliation",
+        "all in all",
+        "creation"
+      ],
+      "themes": [
+        "community",
+        "hope",
+        "rest"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 47 — When All Things Are Reheaded in Love"
+    },
+    "day-048": {
+      "contentId": "day-048",
+      "summary": "Subjection is distinguished from forced compliance and considered as willing communion. The chapter invites obedience to mature through trust into love.",
+      "keywords": [
+        "willing communion",
+        "obedience",
+        "consent"
+      ],
+      "themes": [
+        "freedom",
+        "surrender",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 48 — When Subjection Becomes Communion"
+    },
+    "day-049": {
+      "contentId": "day-049",
+      "summary": "Universal praise is imagined as the free recognition of healing love. Every voice finds a place as resistance becomes blessing rather than enforced silence.",
+      "keywords": [
+        "universal praise",
+        "every voice",
+        "free recognition"
+      ],
+      "themes": [
+        "gratitude",
+        "freedom",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 49 — When Every Voice Joins the Song"
+    },
+    "day-050": {
+      "contentId": "day-050",
+      "summary": "Good news is contemplated as a promise for every creature. The renewal of all things invites readers to reconsider the limits they may have placed on mercy.",
+      "keywords": [
+        "gospel for all",
+        "new creation",
+        "every creature"
+      ],
+      "themes": [
+        "hope",
+        "mercy",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 50 — The Gospel for Every Creature"
+    },
+    "day-051": {
+      "contentId": "day-051",
+      "summary": "Being taken hold of by Christ is described as intimacy rather than possession. Present closeness is welcomed without turning election into permanent exclusion of others.",
+      "keywords": [
+        "election",
+        "closeness",
+        "kinship"
+      ],
+      "themes": [
+        "divine-presence",
+        "grace",
+        "community"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 51 — Taken Hold Of"
+    },
+    "day-052": {
+      "contentId": "day-052",
+      "summary": "Restoration is held together with responsibility for harm. Hope invites honest change and repentance rather than treating mercy as permission to avoid healing.",
+      "keywords": [
+        "responsibility",
+        "harm",
+        "repentance"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "grace",
+        "attention"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 52 — Grace That Does Not Indulge Harm"
+    },
+    "day-053": {
+      "contentId": "day-053",
+      "summary": "The cost of delaying transformation is named without withdrawing hope. The reading invites choosing healing now while the way may be gentler.",
+      "keywords": [
+        "delay",
+        "repentance",
+        "cost of harm"
+      ],
+      "themes": [
+        "attention",
+        "spiritual-growth",
+        "perseverance"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 53 — The Cost of Delay"
+    },
+    "day-054": {
+      "contentId": "day-054",
+      "summary": "Severe images of reckoning are approached through the seriousness of love. The invitation turns from terror toward willing transformation and patient healing.",
+      "keywords": [
+        "healing fire",
+        "terror",
+        "transformation"
+      ],
+      "themes": [
+        "trust",
+        "spiritual-growth",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 54 — The Fire That Heals"
+    },
+    "day-055": {
+      "contentId": "day-055",
+      "summary": "Fear that shrinks the soul is distinguished from reverent trust. Growth becomes a longing for wholeness rather than anxious effort to escape abandonment.",
+      "keywords": [
+        "reverence",
+        "fear",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "love",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 55 — The Fear That Frees"
+    },
+    "day-056": {
+      "contentId": "day-056",
+      "summary": "Justice is pictured as measured and purposeful rather than vengeful. The reading invites yielding now to love’s refining work.",
+      "keywords": [
+        "restorative justice",
+        "refinement",
+        "yielding"
+      ],
+      "themes": [
+        "mercy",
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 56 — Justice That Restores"
+    },
+    "day-057": {
+      "contentId": "day-057",
+      "summary": "Different paths and times of awakening are held within a wide hope of restoration. Confidence in God’s purpose invites present participation rather than carelessness.",
+      "keywords": [
+        "kingdom",
+        "divine purpose",
+        "awakening"
+      ],
+      "themes": [
+        "hope",
+        "trust",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 57 — A Kingdom Wide Enough"
+    },
+    "day-058": {
+      "contentId": "day-058",
+      "summary": "Fear is questioned as a foundation for lasting healing. Trust in mercy supports honest change and hope even when conscience is troubled.",
+      "keywords": [
+        "fear",
+        "mercy",
+        "hopeful change"
+      ],
+      "themes": [
+        "mercy",
+        "hope",
+        "trust"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 58 — When Mercy Is Wider Than Fear"
+    },
+    "day-059": {
+      "contentId": "day-059",
+      "summary": "The dissonance between professed love and expected abandonment is explored. A coherent vision of mercy and justice makes room for a more breathable faith.",
+      "keywords": [
+        "coherent love",
+        "faith",
+        "divine goodness"
+      ],
+      "themes": [
+        "trust",
+        "love",
+        "hope"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 59 — Love That Does Not Contradict Itself"
+    },
+    "day-060": {
+      "contentId": "day-060",
+      "summary": "God all in all becomes an image of gathered wholeness that preserves individual stories. The closing reading rests in a love that heals separation without erasing difference.",
+      "keywords": [
+        "God all in all",
+        "wholeness",
+        "harmony"
+      ],
+      "themes": [
+        "rest",
+        "hope",
+        "love"
+      ],
+      "readingMinutes": 2,
+      "titleOverride": "Day 60 — God All in All"
+    }
+  }
+}

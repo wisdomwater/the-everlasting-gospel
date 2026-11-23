@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "the-everlasting-gospel",
+  "workType": "adaptation",
+  "title": "The Everlasting Gospel",
+  "subtitle": null,
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Georg Klein-Nicolai"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Everlasting Gospel",
+      "authors": [
+        "Georg Klein-Nicolai"
+      ],
+      "edition": "1753 English edition, translated and edited by John Schlee; printed by Christopher Sower, Germantown; written under the pseudonym Paul Siegvolck",
+      "provenance": "Research-selected historical reference: https://archive.org/download/everlastinggospe00sieg/everlastinggospe00sieg.pdf. Internet Archive item https://archive.org/details/everlastinggospe00sieg is a scan contributed by the John Carter Brown Library. Its record dates the English edition to 1753 and credits John Schlee as translator and editor; the title-page OCR credits Paul Siegvolck and the Germantown printer Christopher Sower. Paul Siegvolck is Georg Klein-Nicolai's pseudonym. The original German work appeared in 1705; the library record describes this English edition as a translation of the 1743 Frankfurt edition. This historical public-domain edition is supplied as a reference, not asserted to be the precise edition originally used by the contemporary adapter. Michael Collins distills its restoration theology into sixty pastoral devotional readings rather than reproducing its polemical arguments or providing a scholarly translation. No one-to-one mapping to historical chapters is claimed. The older edition's public-domain status does not establish rights or full-text web eligibility for this contemporary adaptation."
+    }
+  ],
+  "summary": "Sixty brief contemplative readings explore Georg Klein-Nicolai’s hope that divine love will restore all creation. Reflections, gentle questions, and breath prayers hold together mercy, purposeful judgment, responsibility, and trust.",
+  "description": "Michael Collins offers a pastoral devotional adaptation of The Everlasting Gospel by Georg Klein-Nicolai, who wrote under the name Paul Siegvolck. A preface and sixty short readings explore love as God’s nature, judgment directed toward healing, the distinction between a creature and the harm that obscures it, Christ’s reconciling work, and the hope of God being all in all. Each reading includes an opening thought, contemplative reflection, invitational question, and breath prayer. The work makes room for readers wounded by fear-driven religion while treating harm and repentance seriously. It presents a Christian universal-restoration perspective for slow reflection rather than reproducing the original’s argumentative tone. This is a contemporary devotional companion, not a critical edition or a claim to settle every theological question.",
+  "keywords": [
+    "Georg Klein-Nicolai",
+    "Paul Siegvolck",
+    "universal restoration",
+    "Christian universalism",
+    "restorative judgment",
+    "breath prayer",
+    "divine love"
+  ],
+  "themes": [
+    "love",
+    "mercy",
+    "hope",
+    "trust",
+    "grace",
+    "spiritual-growth",
+    "prayer"
+  ],
+  "traditions": [
+    "Christianity",
+    "Christian universalism",
+    "Radical Pietism"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-everlasting-gospel",
+    "amazon": "https://www.amazon.com/dp/B0GF7YQBHQ"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}

@@ -1,0 +1,1019 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "preface",
+      "path": "preface.md",
+      "type": "preface",
+      "title": "Preface",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "day-001",
+      "path": "chapters/001.md",
+      "type": "devotional",
+      "title": "1 - The Heart That Gives Itself",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 1
+    },
+    {
+      "id": "day-002",
+      "path": "chapters/002.md",
+      "type": "devotional",
+      "title": "2 - Love That Does Not Let Go",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 2
+    },
+    {
+      "id": "day-003",
+      "path": "chapters/003.md",
+      "type": "devotional",
+      "title": "3 - When Love Feels Severe",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 3
+    },
+    {
+      "id": "day-004",
+      "path": "chapters/004.md",
+      "type": "devotional",
+      "title": "4 - Fire That Frees",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 4
+    },
+    {
+      "id": "day-005",
+      "path": "chapters/005.md",
+      "type": "devotional",
+      "title": "5 - The Will That Waits",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 5
+    },
+    {
+      "id": "day-006",
+      "path": "chapters/006.md",
+      "type": "devotional",
+      "title": "6 - The Long Yes of God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 6
+    },
+    {
+      "id": "day-007",
+      "path": "chapters/007.md",
+      "type": "devotional",
+      "title": "7 - What Cannot Last Forever",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 7
+    },
+    {
+      "id": "day-008",
+      "path": "chapters/008.md",
+      "type": "devotional",
+      "title": "8 - What Is Not You",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 8
+    },
+    {
+      "id": "day-009",
+      "path": "chapters/009.md",
+      "type": "devotional",
+      "title": "9 - Returning to Right Use",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 9
+    },
+    {
+      "id": "day-010",
+      "path": "chapters/010.md",
+      "type": "devotional",
+      "title": "10 - The Nature Beneath the Fall",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 10
+    },
+    {
+      "id": "day-011",
+      "path": "chapters/011.md",
+      "type": "devotional",
+      "title": "11 - The Measure of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 11
+    },
+    {
+      "id": "day-012",
+      "path": "chapters/012.md",
+      "type": "devotional",
+      "title": "12 - The Wideness We Fear",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 12
+    },
+    {
+      "id": "day-013",
+      "path": "chapters/013.md",
+      "type": "devotional",
+      "title": "13 - The Measure We Carry",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 13
+    },
+    {
+      "id": "day-014",
+      "path": "chapters/014.md",
+      "type": "devotional",
+      "title": "14 - The Honest Mirror",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 14
+    },
+    {
+      "id": "day-015",
+      "path": "chapters/015.md",
+      "type": "devotional",
+      "title": "15 - When Mercy Becomes Spacious",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 15
+    },
+    {
+      "id": "day-016",
+      "path": "chapters/016.md",
+      "type": "devotional",
+      "title": "16 - Stronger Than All Loss",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 16
+    },
+    {
+      "id": "day-017",
+      "path": "chapters/017.md",
+      "type": "devotional",
+      "title": "17 - Strong Enough to Free",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 17
+    },
+    {
+      "id": "day-018",
+      "path": "chapters/018.md",
+      "type": "devotional",
+      "title": "18 - Victory Without Remainder",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 18
+    },
+    {
+      "id": "day-019",
+      "path": "chapters/019.md",
+      "type": "devotional",
+      "title": "19 - When Pride Finally Softens",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 19
+    },
+    {
+      "id": "day-020",
+      "path": "chapters/020.md",
+      "type": "devotional",
+      "title": "20 - Love That Cannot Be Silenced",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 20
+    },
+    {
+      "id": "day-021",
+      "path": "chapters/021.md",
+      "type": "devotional",
+      "title": "21 - The Depth of Forever",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 21
+    },
+    {
+      "id": "day-022",
+      "path": "chapters/022.md",
+      "type": "devotional",
+      "title": "22 - Held Beyond Time",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 22
+    },
+    {
+      "id": "day-023",
+      "path": "chapters/023.md",
+      "type": "devotional",
+      "title": "23 - Seasons Within Forever",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 23
+    },
+    {
+      "id": "day-024",
+      "path": "chapters/024.md",
+      "type": "devotional",
+      "title": "24 - The Returning of All Things",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 24
+    },
+    {
+      "id": "day-025",
+      "path": "chapters/025.md",
+      "type": "devotional",
+      "title": "25 - When the Fire Has Nothing Left to Burn",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 25
+    },
+    {
+      "id": "day-026",
+      "path": "chapters/026.md",
+      "type": "devotional",
+      "title": "26 - What Has No Root Cannot Last",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 26
+    },
+    {
+      "id": "day-027",
+      "path": "chapters/027.md",
+      "type": "devotional",
+      "title": "27 - The Measure of What Endures",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 27
+    },
+    {
+      "id": "day-028",
+      "path": "chapters/028.md",
+      "type": "devotional",
+      "title": "28 - When All Things Are Gathered",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 28
+    },
+    {
+      "id": "day-029",
+      "path": "chapters/029.md",
+      "type": "devotional",
+      "title": "29 - Passing Through Death Toward Life",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 29
+    },
+    {
+      "id": "day-030",
+      "path": "chapters/030.md",
+      "type": "devotional",
+      "title": "30 - The Many Faces of Death—and the Quiet Work of Mercy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 30
+    },
+    {
+      "id": "day-031",
+      "path": "chapters/031.md",
+      "type": "devotional",
+      "title": "31 - Between the Deaths",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 31
+    },
+    {
+      "id": "day-032",
+      "path": "chapters/032.md",
+      "type": "devotional",
+      "title": "32 - Held Even in the Depths",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 32
+    },
+    {
+      "id": "day-033",
+      "path": "chapters/033.md",
+      "type": "devotional",
+      "title": "33 - Beyond Fear, Toward Rest",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 33
+    },
+    {
+      "id": "day-034",
+      "path": "chapters/034.md",
+      "type": "devotional",
+      "title": "34 - The Fire That Heals",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 34
+    },
+    {
+      "id": "day-035",
+      "path": "chapters/035.md",
+      "type": "devotional",
+      "title": "35 - The First Awakening",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 35
+    },
+    {
+      "id": "day-036",
+      "path": "chapters/036.md",
+      "type": "devotional",
+      "title": "36 - Born in Time, Awakened in Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 36
+    },
+    {
+      "id": "day-037",
+      "path": "chapters/037.md",
+      "type": "devotional",
+      "title": "37 - When Every Knee Softens",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 37
+    },
+    {
+      "id": "day-038",
+      "path": "chapters/038.md",
+      "type": "devotional",
+      "title": "38 - The Seasons We Pass Through",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 38
+    },
+    {
+      "id": "day-039",
+      "path": "chapters/039.md",
+      "type": "devotional",
+      "title": "39 - The Stillness Beyond All Ages",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 39
+    },
+    {
+      "id": "day-040",
+      "path": "chapters/040.md",
+      "type": "devotional",
+      "title": "40 - When Mediation Gives Way to Nearness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 40
+    },
+    {
+      "id": "day-041",
+      "path": "chapters/041.md",
+      "type": "devotional",
+      "title": "41 - When Justice Finishes Its Work",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 41
+    },
+    {
+      "id": "day-042",
+      "path": "chapters/042.md",
+      "type": "devotional",
+      "title": "42 - When Grace Has the Final Word",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 42
+    },
+    {
+      "id": "day-043",
+      "path": "chapters/043.md",
+      "type": "devotional",
+      "title": "43 - When Love Prays for All",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 43
+    },
+    {
+      "id": "day-044",
+      "path": "chapters/044.md",
+      "type": "devotional",
+      "title": "44 - The Amen That Holds",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 44
+    },
+    {
+      "id": "day-045",
+      "path": "chapters/045.md",
+      "type": "devotional",
+      "title": "45 - The Amen That Cannot Lie",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 45
+    },
+    {
+      "id": "day-046",
+      "path": "chapters/046.md",
+      "type": "devotional",
+      "title": "46 - Mercy That Misses Nothing",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 46
+    },
+    {
+      "id": "day-047",
+      "path": "chapters/047.md",
+      "type": "devotional",
+      "title": "47 - When All Things Are Reheaded in Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 47
+    },
+    {
+      "id": "day-048",
+      "path": "chapters/048.md",
+      "type": "devotional",
+      "title": "48 - When Subjection Becomes Communion",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 48
+    },
+    {
+      "id": "day-049",
+      "path": "chapters/049.md",
+      "type": "devotional",
+      "title": "49 - When Every Voice Joins the Song",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 49
+    },
+    {
+      "id": "day-050",
+      "path": "chapters/050.md",
+      "type": "devotional",
+      "title": "50 - The Gospel for Every Creature",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 50
+    },
+    {
+      "id": "day-051",
+      "path": "chapters/051.md",
+      "type": "devotional",
+      "title": "51 - Taken Hold Of",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 51
+    },
+    {
+      "id": "day-052",
+      "path": "chapters/052.md",
+      "type": "devotional",
+      "title": "52 - Grace That Does Not Indulge Harm",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 52
+    },
+    {
+      "id": "day-053",
+      "path": "chapters/053.md",
+      "type": "devotional",
+      "title": "53 - The Cost of Delay",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 53
+    },
+    {
+      "id": "day-054",
+      "path": "chapters/054.md",
+      "type": "devotional",
+      "title": "54 - The Fire That Heals",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 54
+    },
+    {
+      "id": "day-055",
+      "path": "chapters/055.md",
+      "type": "devotional",
+      "title": "55 - The Fear That Frees",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 55
+    },
+    {
+      "id": "day-056",
+      "path": "chapters/056.md",
+      "type": "devotional",
+      "title": "56 - Justice That Restores",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 56
+    },
+    {
+      "id": "day-057",
+      "path": "chapters/057.md",
+      "type": "devotional",
+      "title": "57 - A Kingdom Wide Enough",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 57
+    },
+    {
+      "id": "day-058",
+      "path": "chapters/058.md",
+      "type": "devotional",
+      "title": "58 - When Mercy Is Wider Than Fear",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 58
+    },
+    {
+      "id": "day-059",
+      "path": "chapters/059.md",
+      "type": "devotional",
+      "title": "59 - Love That Does Not Contradict Itself",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 59
+    },
+    {
+      "id": "day-060",
+      "path": "chapters/060.md",
+      "type": "devotional",
+      "title": "60 - God All in All",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "day": 60
+    }
+  ],
+  "excluded": [
+    {
+      "path": "blank.md",
+      "reason": "Empty layout placeholder; omission preserves rendered manuscript input."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Cover copy is not in the compiler reading sequence."
+    },
+    {
+      "path": "README.md",
+      "reason": "Repository introduction and source reference, not manuscript content."
+    }
+  ]
+}
